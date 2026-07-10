@@ -311,7 +311,7 @@ API の機能拡充や改善の要望は、freee Public API リクエストフ�
 
 ### GitHub Issues（freee CLI の不具合・改善要望）
 
-https://github.com/yamitzky/freee-cli/issues
+https://github.com/hchonan/freee-cli-go/issues
 
 freee CLI 自体の不具合や改善要望は、上記リポジトリの Issue で報告してください。freee API が提供していない機能のリクエストは、freee Public API リクエストフォーム（https://docs.google.com/forms/d/e/1FAIpQLSdG19OrIdc0nbI-F5L1hkYRAfh4l-qD0ugvuFqxvaOUdXVqXg/viewform）へお願いします。freee サポートでは freee CLI に関するお問い合わせは受け付けておりません。
 

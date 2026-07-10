@@ -1,11 +1,11 @@
 {
-  "name": "freee-cli",
+  "name": "freee-cli-go",
   "version": "0.3.0",
   "description": "freee API を CLI & Agent Skill で操作するためのスキル。詳細な API リファレンスと freee CLI を使用した API 呼び出しガイドを提供。",
   "author": {
-    "name": "yamitzky"
+    "name": "hchonan"
   },
-  "repository": "https://github.com/yamitzky/freee-cli",
+  "repository": "https://github.com/hchonan/freee-cli-go",
   "skills": [
     "./skills"
   ]
