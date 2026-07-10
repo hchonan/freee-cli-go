@@ -1,14 +1,14 @@
-# freee CLI
+# freee CLI (golang実装)
 
-freee API を AI エージェントから操作するための CLI & Agent Skill です。
+freee API を AI エージェントから操作するための CLI (golang実装) と Agent Skill です。
 
 ## このリポジトリについて
 
 これは個人的な私家版です。freee 公式のプロダクトではありません。
 
-元々は [freee/freee-mcp](https://github.com/freee/freee-mcp) をもとに、MCP サーバーではなく CLI + Agent Skill として使うために再構成したものです。その後、npm/Bun/Node.js への依存を減らして単一バイナリで扱えるようにするため、Codex に依頼して TypeScript 実装から Go 実装へ移植しました。
+元々は [yamitzky/freee-cli](https://github.com/yamitzky/freee-cli) において [freee/freee-mcp](https://github.com/freee/freee-mcp) をもとに、MCP サーバーではなく CLI + Agent Skill として使うために再構成したものです。その後、npm/Bun/Node.js への依存を減らして単一バイナリで扱えるようにするため、Codex に依頼して TypeScript 実装から Go 実装へ移植しました。
 
-実利用での検証はかなり限定的です。作者自身も一部の会計 API を試している程度で、会計 API 全体を網羅的に確認しているわけではなく、人事労務・請求書・工数管理・販売 API についてはほぼ未検証です。利用する場合は、実行前にリクエスト内容と freee 側の結果を必ず確認してください。
+実利用での検証はきわめて限定的です。作者自身も一部の会計 API を試している程度で、会計 API 全体を網羅的に確認しているわけではなく、人事労務・請求書・工数管理・販売 API についてはほぼ未検証です。利用する場合は、実行前にリクエスト内容と freee 側の結果を必ず確認してください。
 
 ## できること
 
