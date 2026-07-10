@@ -1823,7 +1823,7 @@ func apiErrorMessage(resp *http.Response) string {
 }
 
 func userAgent() string {
-	return fmt.Sprintf("%s/%s (CLI; +https://github.com/yamitzky/freee-cli)", userAgentName, version)
+	return fmt.Sprintf("%s/%s (CLI; +https://github.com/hchonan/freee-cli-go)", userAgentName, version)
 }
 
 func httpClient() *http.Client {
