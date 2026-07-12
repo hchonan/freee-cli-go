@@ -79,6 +79,7 @@ http://127.0.0.1:54321/callback
 
 ```bash
 freee auth status
+freee auth refresh
 freee company ls
 freee company set <company_id>
 

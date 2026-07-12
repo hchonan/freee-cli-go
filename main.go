@@ -101,6 +101,7 @@ Auth:
   freee auth login --no-open ブラウザを開かず認証URLだけ表示
   freee auth login --remote  リモート環境向けのPort Forwardingガイドを表示
   freee auth logout         ログアウト
+  freee auth refresh        トークンのリフレッシュを試行
   freee auth status         認証状態を表示
 
 Company:
