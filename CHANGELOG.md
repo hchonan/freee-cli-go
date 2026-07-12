@@ -1,5 +1,11 @@
 # freee CLI
 
+## 0.3.1
+
+### Patch Changes
+
+- `freee auth refresh` を追加し、保存済みの refresh token を使って明示的にトークン更新を試行できるようにしました。
+
 ## 0.3.0
 
 ### Minor Changes

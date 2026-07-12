@@ -35,13 +35,26 @@ func handleAuth(command string, args []string) (string, error) {
 			return fmt.Sprintf("Authenticated. Token expires at %s.", time.UnixMilli(tokens.ExpiresAt).UTC().Format(time.RFC3339)), nil
 		}
 		return "Token expired. Run `freee auth login` to re-authenticate.", nil
+	case "refresh":
+		tokens, err := loadTokens()
+		if err != nil {
+			return "", err
+		}
+		if tokens == nil {
+			return "Not authenticated. Run `freee auth login` to authenticate.", nil
+		}
+		newTokens, err := refreshAccessToken(tokens.RefreshToken)
+		if err != nil {
+			return "Token refresh failed: " + err.Error(), nil
+		}
+		return fmt.Sprintf("Token refresh successful. Token expires at %s.", time.UnixMilli(newTokens.ExpiresAt).UTC().Format(time.RFC3339)), nil
 	case "logout":
 		if err := clearTokens(); err != nil {
 			return "", err
 		}
 		return "Logged out. Tokens have been cleared.", nil
 	default:
-		return "Usage: freee auth [login|status|logout]", nil
+		return "Usage: freee auth [login|status|refresh|logout]", nil
 	}
 }
 
